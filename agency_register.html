@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Devenir agence partenaire – TransAfrica</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">TransAfrica</a>
+    <nav id="nav" class="nav" aria-label="Compte"></nav>
+  </header>
+
+  <main class="wrap">
+    <a class="back" href="index.html">← Accueil</a>
+    <h1 class="page-title">Devenir agence partenaire</h1>
+    <p id="status" class="status" role="status" aria-live="polite" hidden></p>
+    <div id="existing" class="card stack" hidden></div>
+
+    <form id="register-form" class="card" novalidate hidden>
+      <div class="field">
+        <label for="name">Nom de l'agence</label>
+        <input id="name" type="text" maxlength="100" autocomplete="organization">
+      </div>
+      <div class="field">
+        <label for="legal">Raison sociale (facultatif)</label>
+        <input id="legal" type="text" maxlength="150" autocomplete="off">
+      </div>
+      <div class="field">
+        <label for="country">Pays</label>
+        <select id="country"></select>
+      </div>
+      <div class="field">
+        <label for="city">Ville</label>
+        <select id="city"></select>
+      </div>
+      <div class="field">
+        <label for="address">Adresse (facultatif)</label>
+        <input id="address" type="text" maxlength="200" autocomplete="street-address">
+      </div>
+      <div class="field">
+        <label for="phone">Téléphone de l'agence</label>
+        <input id="phone" type="tel" inputmode="tel" maxlength="30" autocomplete="tel" placeholder="+221 77 000 00 00">
+      </div>
+      <div class="field">
+        <label for="email">E-mail de l'agence</label>
+        <input id="email" type="email" maxlength="254" autocomplete="email">
+      </div>
+      <div class="field">
+        <label for="rccm">Numéro RCCM ou NINEA (facultatif)</label>
+        <input id="rccm" type="text" maxlength="50" autocomplete="off">
+      </div>
+      <p class="note">Votre demande sera examinée par l'équipe TransAfrica. Vous serez prévenu dans l'application. Rien n'est publié avant la validation.</p>
+      <button class="btn" id="submit-btn" type="submit">Envoyer ma demande</button>
+    </form>
+  </main>
+
+  <script type="module" src="js/session.js"></script>
+  <script type="module" src="js/agency_register.js"></script>
+</body>
+</html>
