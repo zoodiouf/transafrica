@@ -4,7 +4,8 @@ const nav = document.getElementById("nav");
 const PRO_LINKS = {
   AGENCY_ADMIN: { href: "agency.html", text: "Espace agence" },
   AGENCY_AGENT: { href: "agency.html", text: "Espace agence" },
-  DRIVER: { href: "driver.html", text: "Espace chauffeur" }
+  DRIVER: { href: "driver.html", text: "Espace chauffeur" },
+  SUPER_ADMIN: { href: "admin.html", text: "Administration" }
 };
 let timer = null;
 let token = 0;
