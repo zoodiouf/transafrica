@@ -193,5 +193,7 @@ input[type="datetime-local"] {
 }
 .edit-panel { border-top: 1px solid var(--border); margin-top: 8px; padding-top: 12px; display: grid; gap: 8px; }
 .chk { display: flex; align-items: center; gap: 8px; min-height: 44px; }
+.detail-list { background: #F9FAFB; border-radius: 8px; padding: 8px 12px; margin: 8px 0 0; }
+.trip-top .meta { white-space: nowrap; }
 .chk input { width: auto; min-height: 0; }
 
