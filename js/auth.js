@@ -107,6 +107,7 @@ async function init() {
       if (password !== password2) {
         show("Les deux mots de passe ne sont pas identiques.", "error");
         return;
+        
       }
 
       submitBtn.disabled = true;
