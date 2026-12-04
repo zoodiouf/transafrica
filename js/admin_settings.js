@@ -26,6 +26,7 @@ const cBook = check("Réservations ouvertes");
 const cShip = check("Envois de colis ouverts");
 const saveGeneral = el("button", "btn", "Enregistrer les réglages");
 saveGeneral.type = "submit";
+formEl.autocomplete = "off";
 formEl.append(el("h2", "h2", "Réglages généraux"),
   field("Durée de blocage des sièges (minutes, 1 à 60)", fHold),
   field("Commission par défaut de la plateforme (%)", fComm),
@@ -40,6 +41,7 @@ const saveRefund = el("button", "btn", "Enregistrer les règles de remboursement
 saveRefund.type = "submit";
 const rform = el("form", "card");
 rform.noValidate = true;
+rform.autocomplete = "off";
 rform.append(el("h2", "h2", "Règles de remboursement"),
   field("Remboursement total jusqu'à (heures avant le départ)", fFull),
   field("Annulation impossible pour le client à moins de (heures avant le départ)", fCut),
