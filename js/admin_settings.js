@@ -82,7 +82,7 @@ async function loadSettings(message) {
     .maybeSingle();
   if (error || !data) {
     if (error) console.error(error.code || error.message);
-    show("Impossible de charger les réglages. Réessayez dans un instant.", "error");
+    show("Impossible de charger les réglages : " + (error ? (error.code || "") + " " + (error.message || "") : "aucune donnée"), "error");
     return false;
   }
   current = data;
