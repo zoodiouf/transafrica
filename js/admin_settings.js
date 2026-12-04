@@ -87,6 +87,7 @@ async function loadSettings(message) {
   }
   current = data;
   fill();
+  setTimeout(fill, 300);
   show(message || "", "");
   return true;
 }
