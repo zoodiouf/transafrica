@@ -15,12 +15,22 @@
   <main class="wrap">
     <h1 class="page-title">Valider un billet</h1>
 
+    <section id="camera-card" class="card stack" hidden>
+      <div id="camera-box" class="camera-box" hidden>
+        <video id="video" playsinline muted></video>
+        <canvas id="frame" hidden></canvas>
+        <div class="camera-frame" aria-hidden="true"></div>
+      </div>
+      <button id="camera-btn" class="btn" type="button">📷 Scanner avec la caméra</button>
+      <p id="camera-hint" class="note">Placez le QR code du billet dans le cadre. La validation est automatique.</p>
+    </section>
+
     <form id="scan-form" class="card" novalidate>
       <div class="field">
-        <label for="code">Code du billet</label>
+        <label for="code">Ou saisissez le code du billet</label>
         <input id="code" type="text" maxlength="100" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="TK-XXXXXXXXXX">
       </div>
-      <button class="btn" id="submit-btn" type="submit">Valider le billet</button>
+      <button class="btn btn-secondary" id="submit-btn" type="submit">Valider ce code</button>
     </form>
 
     <p id="status" class="status" role="status" aria-live="polite" hidden></p>
